@@ -28,7 +28,4 @@ Heidi Meudt and Jen Tate look back on my PhD at Massey University and our search
 
 Heidi Meudt recounts one of my first field trips in New Zealand, collecting plants in the Richmond Range.
 
-<div style="display:flex;gap:1rem;align-items:center;margin-top:1.5rem">
-  <img src="/images/flower.jpg" alt="Flower" loading="lazy" style="width:55%;height:auto">
-  <img src="/images/me.png" alt="Weixuan Ning" loading="lazy" style="width:38%;height:auto">
-</div>
+<img src="/images/me.png" alt="Weixuan Ning" loading="lazy" style="display:block;max-width:100%;width:300px;height:auto;margin:1.5rem auto">
