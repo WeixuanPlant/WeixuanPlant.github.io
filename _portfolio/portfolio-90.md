@@ -14,12 +14,6 @@ Our [2026 study in *PNAS*](https://doi.org/10.1073/pnas.2607107123) traced domes
 
 Why does that matter for breeding? Many small genetic changes contributed to domestication. Wild populations still carry variation that farmers and breeders could draw on as growing conditions change. To make that diversity easier to study, we assembled [four wild cotton genomes from Yucatán](https://doi.org/10.64898/2026.11.02.763792) (bioRxiv preprint).
 
-### Research talk
-
-<iframe title="Weixuan Ning: Cotton vs. Maize: Same plot, with a twist?" src="https://www.youtube-nocookie.com/embed/gqp9OdFPJu4" style="display:block;width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-[Watch my talk, *Cotton vs. Maize: Same plot, with a twist?*, on YouTube](https://www.youtube.com/watch?v=gqp9OdFPJu4) · Zeavolution
-
 ### In the news
 
 - [Phys.org](https://phys.org/news/2026-06-cotton-roots-yucatan-peninsula-wild.html) covers the search for upland cotton’s origins and the diversity that survives on the Yucatán coast.
