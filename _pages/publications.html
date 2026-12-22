@@ -6,21 +6,20 @@ author_profile: true
 
 {% include base_path %}
 
-<h2>Preprints and manuscripts in preparation</h2>
+<h2>Preprints and manuscripts</h2>
 {% for post in site.publications reversed %}
   {% if post.category == 'preprints' %}
-    {% include archive-single.html %}
+    {{ post.excerpt | markdownify }}
   {% endif %}
 {% endfor %}
+
+<p>McMurchie, E. K., Grover, C. E., <strong>Ning, W.</strong>, Ruiz-Sanchez, E., de Castro Oliveira, I. L., &amp; Clark, L. G. (2026). Nuclear phylogenomic analysis of Neotropical woody bamboos clarifies the evolutionary history of adaptation to savannas and reveals a new genus in Guaduinae (Poaceae: Bambusoideae). <em>Taxon</em>. <em>Under review.</em></p>
+<p>Fung, U. Y. Y., Sands, A. F., Andersson, A. A., Reid, K., <strong>Ning, W.</strong>, Tam, S. T., … &amp; Merilä, J. (2026). Genetics and protection of <em>Aquilaria</em> species (Thymelaeaceae) vulnerable to illegal harvesting. <em>Taxon</em>. <em>Under review.</em></p>
+<p>Jones, H. R., Newmarch, S. C., <strong>Ning, W.</strong>, &amp; Tate, J. A. (2026). Phased long-read target enrichment data reveal allopolyploid origins of model and non-model plant groups. <em>Applications in Plant Sciences</em>. <em>Under review.</em></p>
 
 <p><strong>Ning, W.</strong>, Meudt, H. M., Heenan, P. B., Lee, W. G., &amp; Tate, J. A. (2026). Diversification of the polyploid-rich genus <em>Azorella</em> (Apiaceae) in New Zealand. <em>Annals of Botany</em>. <em>In preparation.</em></p>
 <p>Tian, Z.<sup>†</sup>, <strong>Ning, W.</strong><sup>†</sup>, Xiong, X.<sup>†</sup>, Duan, L.<sup>†</sup>, Liu, X.<sup>†</sup>, Niu, R.<sup>†</sup>, Meng, Z., Shi, G., Hu, S., Gao, C., Zhang, M., Sun, C., Tang, H., Yang, Z., Grover, C. E., Wendel, J. F., Hu, G., &amp; Ma, X. (2026). Evolutionary pangenomics illuminates cotton domestication and diversification. <em>In preparation.</em></p>
 <p><small>† Equal contribution.</small></p>
-
-<h2>Manuscripts under review</h2>
-<p>McMurchie, E. K., Grover, C. E., <strong>Ning, W.</strong>, Ruiz-Sanchez, E., de Castro Oliveira, I. L., &amp; Clark, L. G. (2026). Nuclear phylogenomic analysis of Neotropical woody bamboos clarifies the evolutionary history of adaptation to savannas and reveals a new genus in Guaduinae (Poaceae: Bambusoideae). <em>Taxon</em>.</p>
-<p>Fung, U. Y. Y., Sands, A. F., Andersson, A. A., Reid, K., <strong>Ning, W.</strong>, Tam, S. T., … &amp; Merilä, J. (2026). Genetics and protection of <em>Aquilaria</em> species (Thymelaeaceae) vulnerable to illegal harvesting. <em>Taxon</em>.</p>
-<p>Jones, H. R., Newmarch, S. C., <strong>Ning, W.</strong>, &amp; Tate, J. A. (2026). Phased long-read target enrichment data reveal allopolyploid origins of model and non-model plant groups. <em>Applications in Plant Sciences</em>.</p>
 
 {% for category in site.publication_category %}
   {% if category[0] == 'preprints' %}
@@ -30,7 +29,7 @@ author_profile: true
   {% if entries.size > 0 %}
     <h2>{{ category[1].title }}</h2>
     {% for post in entries reversed %}
-      {% include archive-single.html %}
+      {{ post.excerpt | markdownify }}
     {% endfor %}
   {% endif %}
 {% endfor %}

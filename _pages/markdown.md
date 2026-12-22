@@ -22,10 +22,21 @@ Heidi Meudt and Jen Tate look back on my PhD at Massey University and our search
 
 ---
 
-### [Botanical field work with students](https://blog.tepapa.govt.nz/2020/08/17/botanical-field-work-with-students/)
+<div class="fieldwork-note">
+  <img src="/images/me.png" alt="Weixuan Ning in the mountains of New Zealand" width="300" height="225" loading="lazy">
+  <div>
+    <h3><a href="https://blog.tepapa.govt.nz/2020/08/17/botanical-field-work-with-students/">Botanical field work with students</a></h3>
+    <p><em>August 17, 2020 · Te Papa’s Blog</em></p>
+    <p>Heidi Meudt recounts one of my first field trips in New Zealand, collecting plants in the Richmond Range.</p>
+  </div>
+</div>
 
-*August 17, 2020 · Te Papa’s Blog*
-
-Heidi Meudt recounts one of my first field trips in New Zealand, collecting plants in the Richmond Range.
-
-<img src="/images/me.png" alt="Weixuan Ning" loading="lazy" style="display:block;max-width:100%;width:300px;height:auto;margin:1.5rem auto">
+<style>
+.fieldwork-note { display: flow-root; }
+.fieldwork-note h3 { margin-top: 0; }
+.fieldwork-note img { float: right; width: 38%; max-width: 300px; height: auto; margin: 0 0 1rem 1.5rem; }
+@media (max-width: 640px) {
+  .fieldwork-note { display: flex; flex-direction: column-reverse; }
+  .fieldwork-note img { width: 100%; margin: 0 auto; }
+}
+</style>
