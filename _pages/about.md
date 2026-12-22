@@ -7,10 +7,10 @@ redirect_from:
   - /about.html
 ---
 
-I am **Weixuan Ning**, a plant evolutionary biologist focused on understanding how plants evolve across both natural and human-influenced systems. I am currently a postdoctoral researcher with [Dr. Jonathan Wendel and Dr. Corrinne Grover](https://faculty.sites.iastate.edu/jfw/) at Iowa State University. My research centers on the use of genomic data to uncover patterns of variation, adaptation, and divergence, with particular interest in processes such as **genomic conservation** and **crop domestication**. 
+I’m **Weixuan Ning**, a plant evolutionary biologist and postdoctoral researcher at Iowa State University. I study how plants adapt to different environments, how new species arise, and how people have shaped the genetic diversity of crops.
 
-By integrating population genomics, evolutionary theory, and comparative approaches, I aim to reveal how genetic diversity is shaped over time and how these patterns inform both the history and future resilience of plant species. 
+I use population genomics and comparisons across genomes to trace these histories. In [wild cotton](/portfolio/portfolio-90/), my collaborators and I traced the origins of upland cotton domestication to Mexico’s Yucatán Peninsula. My work on maize explores how genomes vary among lines, including which genes they share and which are unique to particular lines.
 
-A key direction of my work is exploring complex evolutionary mechanisms, especially **polyploidization**, and its role in shaping plant genomes and phenotypes. I am particularly interested in how genome duplication influences adaptation, trait evolution, and the emergence of novel diversity, especially in crop species and their **wild relatives**.
+I also study how hybridization and whole-genome duplication shape plant diversity, from [Australian cotton](/portfolio/portfolio-89/) to [*Azorella* in New Zealand](/portfolio/portfolio-92/). My conservation research asks how genetic evidence can guide efforts to protect threatened plants, including *Kokia* in Hawaiʻi and [*Aquilaria sinensis* in Hong Kong](/portfolio/portfolio-91/).
 
-Through this lens, my research bridges fundamental evolutionary questions with applied challenges in agriculture and biodiversity conservation, contributing to a deeper understanding of plant evolution in a rapidly changing world.
+[Explore my research](/portfolio/) · [Browse publications](/publications/) · [View my CV](/cv/)

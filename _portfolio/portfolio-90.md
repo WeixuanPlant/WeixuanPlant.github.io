@@ -4,20 +4,32 @@ excerpt: "Exploring the genetic diversity of wild cotton (*Gossypium hirsutum*) 
 collection: portfolio
 ---
 
-<br/>
-<img src='/images/Yucatancotton.png' width='700'>
+### Where did upland cotton originate?
 
-### Background
-Wild cotton today is a relatively uncommon plant, this rarity resulting from both intentional human activities, including habitat destruction and intentional eradication as a putative reservoir of boll weevil, and unintentional processes such as increased competition from other plants in fire and flood-controlled habitats and natural population turnover due to storms and natural succession. Truly wild cotton has a large aggregate but locally sporadic natural distribution in the drier coastal areas of the American tropics and subtropics, including areas of the northern Yucatan Peninsula, SW Florida, SW Puerto Rico, and a number of additional islands throughout the Caribbean. Initial domestication is thought to have occurred perhaps 4,000 years ago in the northern Yucatan, with subsequent spread as a semi-domesticated plant throughout both its natural range and far beyond to its present status as the world’s most important fiber plant. Accompanying the many millennia of human-mediated dispersal and plant improvement was a complicated history of repeated escape of semi-domesticates back into natural settings, as well as hybridization with a second, independently domesticated cotton, *Gossypium barbadense*. These reestablished or naturalized semi-wild cottons are often difficult to distinguish from the rarer, truly wild populations. Thus, understanding the genomic diversity of wild cotton is challenging. It also is important for our appreciation of the true scope of the natural gene pool, the portion of it that was captured by the domestication process, and by implication, the total diversity which was never incorporated into the crop plant and thus represents a precious natural gene pool reservoir.
+The cotton plants growing along a beach can be wild, descendants of escaped crops, or a mixture of both. That makes it hard to trace the origins of upland cotton (*Gossypium hirsutum*) from geography alone. We compared genomes from wild and cultivated plants to distinguish those histories.
 
-### Aims
-- Can population genetic analyses be used to identify relationships between domesticated and wild cotton?
-- How much genetic diversity exists in wild _Gossypium hirsutum_, and how is it distributed within and among populations?
-- Can we identify the domestication and diversity center of wild cotton?
+<img src="/images/Yucatancotton.png" alt="Cotton on the Yucatán Peninsula" width="700" style="max-width:100%;height:auto">
 
-### Output
+Our [2026 study in *PNAS*](https://doi.org/10.1073/pnas.2607107123) traced domestication to the **northwestern Yucatán Peninsula** in Mexico. Wild populations there retained the greatest genetic diversity we observed. Populations in northeastern Yucatán and the Caribbean showed signs of past reductions in population size.
+
+Why does that matter for breeding? Many small genetic changes contributed to domestication. Wild populations still carry variation that farmers and breeders could draw on as growing conditions change. To make that diversity easier to study, we assembled [four wild cotton genomes from Yucatán](https://doi.org/10.64898/2026.11.02.763792) (bioRxiv preprint).
+
+### Research talk
+
+<iframe title="Weixuan Ning: Cotton vs. Maize: Same plot, with a twist?" src="https://www.youtube-nocookie.com/embed/gqp9OdFPJu4" style="display:block;width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+[Watch my talk, *Cotton vs. Maize: Same plot, with a twist?*, on YouTube](https://www.youtube.com/watch?v=gqp9OdFPJu4) · Zeavolution
+
+### In the news
+
+- [Phys.org](https://phys.org/news/2026-06-cotton-roots-yucatan-peninsula-wild.html) covers the search for upland cotton’s origins and the diversity that survives on the Yucatán coast.
+- [USDA Agricultural Research Service](https://www.ars.usda.gov/research/publications/publication/?seqNo115=434669) explains how wild cotton could contribute to crop improvement.
+- [Anthropology.net](https://www.anthropology.net/p/a-40-year-search-for-cottons-birthplace) explores the 40-year search for cotton’s birthplace. The full podcast episode requires a subscription.
+
+### Journal articles
+
 [**Ning, W.**, Arick, M. A., Udall, J. A., Hsu, C. Y., Abdala-Roberts, L., Solís-Rodríguez, U., ... & Wendel, J. F. (2026). Genomic diversity and the domestication history of cotton (Gossypium hirsutum). Proceedings of the National Academy of Sciences, 123(21), e2607107123.
-](https://www.pnas.org/doi/abs/10.1073/pnas.2607107123) 
+](https://www.pnas.org/doi/abs/10.1073/pnas.2607107123)
 
 [**Ning, W.**, Hu, G., Yuan, D., Arick, M. A., Hsu, C. Y., Magbanua, Z. V., ... & Wendel, J. F. (2026). Comparative population genomics of relictual Caribbean island *Gossypium hirsutum*. Molecular Ecology, 35(2), e70239.](https://onlinelibrary.wiley.com/doi/full/10.1111/mec.70239)
 
