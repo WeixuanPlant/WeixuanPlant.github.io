@@ -8,8 +8,6 @@ author_profile: true
 
 *October 9, 2026 · Zeavolution · Video*
 
-In this talk, I compare the domestication histories of cotton and maize and ask where their stories diverge.
-
 <iframe title="Weixuan Ning: Cotton vs. Maize: Same plot, with a twist?" src="https://www.youtube-nocookie.com/embed/gqp9OdFPJu4" style="display:block;width:100%;aspect-ratio:16/9;height:auto;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ---
