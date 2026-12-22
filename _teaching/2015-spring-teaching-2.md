@@ -25,7 +25,9 @@ April 10, 2025
 ---
 ### Co-Instructor, [EEOB 566 – Molecular Evolution](https://catalog.iastate.edu/previouscatalogs/2022-2023/azcourses/eeob/)
 *Dept. Ecology, Evolution, and Organismal Biology, Iowa State University*  
-Sep 2024 – Dec 2024; [Download syllabus (PDF)](/files/Syllabus_2024.pdf)  
+September–December 2026 and September–December 2024
+
+[Download the 2024 syllabus (PDF)](/files/Syllabus_2024.pdf)
 
 - Co-taught a graduate-level seminar/discussion course on gene and genome evolution  
 - Led paper discussions and facilitated student engagement with current literature in evolutionary genomics  
