@@ -20,6 +20,6 @@ Education
 
 * B.S. in Biotechnology, Jinzhong University, 2015
 
-[Download my CV (PDF, 5 pages)](/files/03_Weixuan_CV2026.pdf?v=2026-hufford)
+[Download CV — December 21, 2026 (PDF)](/files/03_Weixuan_CV2026.pdf?v=20261221-r2)
 
-<iframe title="Weixuan Ning’s curriculum vitae" src="/files/03_Weixuan_CV2026.pdf?v=2026-hufford" width="100%" height="1000"></iframe>
+<iframe title="Weixuan Ning’s curriculum vitae" src="/files/03_Weixuan_CV2026.pdf?v=20261221-r2" width="100%" height="1000"></iframe>

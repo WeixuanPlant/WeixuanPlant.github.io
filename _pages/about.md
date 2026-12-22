@@ -7,10 +7,8 @@ redirect_from:
   - /about.html
 ---
 
-I’m **Weixuan Ning**, a plant evolutionary biologist and postdoctoral researcher at Iowa State University. I study how plants adapt to different environments, how new species arise, and how people have shaped the genetic diversity of crops.
+I am **Weixuan Ning**, a plant evolutionary biologist and postdoctoral researcher at Iowa State University. I study how plants evolve in natural and agricultural environments, with a particular interest in how genetic diversity arises and persists over time.
 
-I use population genomics and comparisons across genomes to trace these histories. In [wild cotton](/portfolio/portfolio-90/), my collaborators and I traced the origins of upland cotton domestication to Mexico’s Yucatán Peninsula. My work on maize explores how genomes vary among lines, including which genes they share and which are unique to particular lines.
+My research combines population genomics, comparative genomics, and evolutionary theory to understand how plants adapt to their surroundings and how new species form. I am especially interested in how the movement of genes among populations, hybridization, and whole-genome duplication shape the diversity we see today.
 
-I also study how hybridization and whole-genome duplication shape plant diversity, from [Australian cotton](/portfolio/portfolio-89/) to [*Azorella* in New Zealand](/portfolio/portfolio-92/). My conservation research asks how genetic evidence can guide efforts to protect threatened plants, including *Kokia* in Hawaiʻi and [*Aquilaria sinensis* in Hong Kong](/portfolio/portfolio-91/).
-
-[Explore my research](/portfolio/) · [Browse publications](/publications/) · [View my CV](/cv/)
+Two themes connect my work on wild plants and crops: **biodiversity conservation** and **crop domestication**. I use genomic evidence to trace the histories of threatened species and to explore what crops and their wild relatives can teach us about the genetic changes that accompanied domestication.
